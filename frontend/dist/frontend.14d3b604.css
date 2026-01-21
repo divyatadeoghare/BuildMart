@@ -1,0 +1,265 @@
+:root {
+  color: #0f172a;
+  --primary: #1d4ed8;
+  --secondary: #334155;
+  --light: #f8fafc;
+  --border: #e2e8f0;
+  --radius: 12px;
+  background: #f1f5f9;
+  font-family: Segoe UI, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #f1f5f9;
+  margin: 0;
+}
+
+.topbar {
+  color: #fff;
+  background: #0f172a;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+  display: flex;
+}
+
+.brand {
+  letter-spacing: .6px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.actions {
+  align-items: center;
+  gap: 10px;
+  display: flex;
+}
+
+.pill {
+  background: var(--primary);
+  color: #fff;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pill.secondary {
+  background: var(--secondary);
+}
+
+button {
+  background: var(--primary);
+  color: #fff;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-weight: 600;
+  transition: all .2s;
+}
+
+button:hover {
+  opacity: .9;
+}
+
+button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+button.ghost {
+  border: 1px solid var(--border);
+  color: #0f172a;
+  background: none;
+}
+
+button.primary {
+  width: 100%;
+}
+
+.layout {
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px;
+  display: grid;
+}
+
+.hero {
+  border-radius: var(--radius);
+  text-align: center;
+  background: #e0e7ff;
+  border: 1px solid #c7d2fe;
+  margin-bottom: 16px;
+  padding: 20px;
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+}
+
+.hero p {
+  margin: 0;
+}
+
+.filters {
+  gap: 12px;
+  margin-bottom: 14px;
+  display: flex;
+}
+
+input, select {
+  border: 1px solid var(--border);
+  background: #fff;
+  border-radius: 10px;
+  width: 100%;
+  padding: 12px;
+}
+
+.grid {
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 14px;
+  display: grid;
+}
+
+.card {
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: #fff;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  transition: all .2s;
+  display: flex;
+  box-shadow: 0 6px 12px #0f172a0d;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px #0f172a14;
+}
+
+.card__title {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.card__meta {
+  color: #64748b;
+  text-transform: capitalize;
+  font-size: 12px;
+}
+
+.card__desc {
+  color: #475569;
+  min-height: 48px;
+  font-size: 14px;
+}
+
+.card__footer {
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+}
+
+.price {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.stock {
+  color: #475569;
+  font-size: 12px;
+}
+
+.sidebar {
+  flex-direction: column;
+  gap: 14px;
+  display: flex;
+}
+
+.panel {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #fff;
+  padding: 16px;
+  box-shadow: 0 6px 12px #0f172a0d;
+}
+
+.panel__header {
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  font-weight: 700;
+  display: flex;
+}
+
+.cart-list {
+  flex-direction: column;
+  gap: 10px;
+  margin: 0 0 12px;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+
+.cart-list li {
+  border-bottom: 1px solid #f1f5f9;
+  justify-content: space-between;
+  padding-bottom: 8px;
+  display: flex;
+}
+
+.form {
+  flex-direction: column;
+  gap: 12px;
+  display: flex;
+}
+
+.form label {
+  flex-direction: column;
+  gap: 6px;
+  display: flex;
+}
+
+.form label span {
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.form input, .form select {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.alert {
+  color: #92400e;
+  text-align: center;
+  background: #fef3c7;
+  border: 1px solid #facc15;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  padding: 12px;
+}
+
+@media (width <= 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .filters {
+    flex-direction: column;
+  }
+}
+/*# sourceMappingURL=frontend.14d3b604.css.map */
